@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" rx="24" fill="#04101f"/>
+<text x="36" y="52" font-family="sans-serif" font-size="24" font-weight="700" fill="#eaf6ff">ARA 203 · E-mails que Funcionam</text>
+<text x="36" y="80" font-family="sans-serif" font-size="14" fill="#8fb6d9">Notas do e-mail de demonstração (assunto “URGENTE!!!”)</text>
+<text x="36" y="126" font-family="sans-serif" font-size="15" fill="#eaf6ff">Assunto</text>
+<rect x="170" y="108" width="460" height="22" rx="11" fill="#0b2239"/>
+<rect x="170" y="108" width="55" height="22" rx="11" fill="#38bdf8"/>
+<text x="684" y="126" font-family="sans-serif" font-size="16" font-weight="700" fill="#38bdf8" text-anchor="end">12</text>
+<text x="36" y="188" font-family="sans-serif" font-size="15" fill="#eaf6ff">Estrutura</text>
+<rect x="170" y="170" width="460" height="22" rx="11" fill="#0b2239"/>
+<rect x="170" y="170" width="138" height="22" rx="11" fill="#60a5fa"/>
+<text x="684" y="188" font-family="sans-serif" font-size="16" font-weight="700" fill="#60a5fa" text-anchor="end">30</text>
+<text x="36" y="250" font-family="sans-serif" font-size="15" fill="#eaf6ff">Tom</text>
+<rect x="170" y="232" width="460" height="22" rx="11" fill="#0b2239"/>
+<rect x="170" y="232" width="101" height="22" rx="11" fill="#818cf8"/>
+<text x="684" y="250" font-family="sans-serif" font-size="16" font-weight="700" fill="#818cf8" text-anchor="end">22</text>
+<text x="36" y="312" font-family="sans-serif" font-size="15" fill="#eaf6ff">Legibilidade</text>
+<rect x="170" y="294" width="460" height="22" rx="11" fill="#0b2239"/>
+<rect x="170" y="294" width="285" height="22" rx="11" fill="#22d3ee"/>
+<text x="684" y="312" font-family="sans-serif" font-size="16" font-weight="700" fill="#22d3ee" text-anchor="end">62</text>
+<text x="36" y="378" font-family="sans-serif" font-size="13" fill="#8fb6d9">Veredito: reescrever antes de enviar · gerado pelo próprio ara203 (comando grafico)</text>
+</svg>
